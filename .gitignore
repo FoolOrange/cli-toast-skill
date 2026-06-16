@@ -1,0 +1,8 @@
+# Ignore build artifacts from the source project
+build/
+*.obj
+*.pdb
+
+# OS files
+Thumbs.db
+.DS_Store
