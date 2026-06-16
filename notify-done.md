@@ -64,7 +64,7 @@ powershell -Command "$p=[Environment]::GetEnvironmentVariable('Path','User'); "`
 
 **检测方式（任选其一）：**
 - 尝试执行 `toasty-ng --version` 看是否成功
-- 或检查 `C:\Users\zhangcheng\AppData\Local\toasty\toasty-ng.exe` 是否存在
+- 或检查 `C:\Users\Kynota\AppData\Local\toasty\toasty-ng.exe` 是否存在
 - 或 `where toasty-ng 2>nul`
 
 **降级示例：**
@@ -130,7 +130,7 @@ msg * "Reasonix: xxx完成"
 需要安装 BurntToast：`Install-Module -Name BurntToast -Force -Scope CurrentUser`
 
 ```
-powershell -ExecutionPolicy Bypass -File "C:\Users\zhangcheng\.reasonix\scripts\notify-done.ps1" -Message "Reasonix 请求: xxx" -CLIName "Reasonix" -UniqueId "xxx" -ConsentRequired -WaitSeconds 60
+powershell -ExecutionPolicy Bypass -File "C:\Users\Kynota\.reasonix\scripts\notify-done.ps1" -Message "Reasonix 请求: xxx" -CLIName "Reasonix" -UniqueId "xxx" -ConsentRequired -WaitSeconds 60
 ```
 输出 `CONSENT_NEEDED` → 用户点击 → `ACTIVATED` → 调用方 `ask_choice`
 
